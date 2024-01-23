@@ -12,3 +12,5 @@
 - [Contents of Interest](https://github.com/Udaykir02/GDP_Group-3/wiki/contents)
 
 - [Backend](https://github.com/Udaykir02/GDP_Group-3/wiki/Backend)
+
+- [Order Processing Workflow](https://github.com/Udaykir02/GDP_Group-3/wiki/OrderProcessing)
