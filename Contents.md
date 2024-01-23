@@ -13,6 +13,6 @@
 > In the Payments Page, users find information about accepted payment methods (credit cards, PayPal) and assurances regarding secure payment processing. They can input or modify billing details, review the order summary, and proceed to finalize the payment securely.
 
 ## Orders/Order confirm page
-> Finally, the Orders/Order Confirm Page displays a confirmation message with the order number, a detailed receipt, and confirmation of shipping details with an estimated delivery date. Users are informed about the next steps, whether it's tracking the order or reaching out to customer support. Throughout, the content is crafted to align with the platform's branding, ensuring a positive and user-friendly experience.
+> Finally, the Orders/Order Confirm Page displays a confirmation message with the order number, a detailed receipt, and confirmation of shipping details with an estimated delivery date. Users are informed about the next steps, whether it's tracking the order or reaching out to customer support. 
 
 Throughout, the content is crafted to align with the platform's branding, ensuring a positive and user-friendly experience.
