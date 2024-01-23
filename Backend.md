@@ -8,9 +8,9 @@ MongoDB is a suitable choice for building the backend of an e-commerce website, 
 - Start the MongoDB server: `mongod`
 - Connect to the server in another terminal: `mongo`
 - Create databases for your e-commerce application:
-  -use ecommerce_products
-  -use ecommerce_users
-  -use ecommerce_orders
+  use ecommerce_products,
+  ecommerce_users,
+  ecommerce_orders.
 ### 3. Connect to MongoDB in your Backend
 - Node.js (using mongoose)
 ### 4. Define Product, User, and Order Models
