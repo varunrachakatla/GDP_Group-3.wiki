@@ -8,3 +8,5 @@
 - [UI/UX](https://github.com/Udaykir02/GDP_Group-3/wiki/UI/UX)
 
 - [Product Management](https://github.com/Udaykir02/GDP_Group-3/wiki/ProdManagement)
+
+- [Contents of Interest](https://github.com/Udaykir02/GDP_Group-3/wiki/Home/contents)
