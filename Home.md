@@ -9,4 +9,4 @@
 
 - [Product Management](https://github.com/Udaykir02/GDP_Group-3/wiki/ProdManagement)
 
-- [Contents of Interest](https://github.com/Udaykir02/GDP_Group-3/wiki/Home/contents)
+- [Contents of Interest](https://github.com/Udaykir02/GDP_Group-3/wiki/contents)
