@@ -1,6 +1,6 @@
 # Using MongoDB as Backend for E-commerce website
 ## Introduction
-MongoDB is a suitable choice for building the backend of an e-commerce website, offering flexibility and scalability for handling product data, user information, and transaction records. Below is a guide to help you get started with MongoDB for your e-commerce backend.
+MongoDB is a suitable choice for building the backend of an e-commerce website, offering flexibility and scalability for handling product data, user information, and transaction records. Below is a guide to help you get started with MongoDB for e-commerce backend.
 ## Getting Started
 ### 1. Install MongoDB
 ### 2. Set Up Databases
