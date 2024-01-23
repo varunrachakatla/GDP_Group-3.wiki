@@ -6,3 +6,5 @@
 [Frameworks&Libraries](https://github.com/Udaykir02/GDP_Group-3/wiki/Frameworks-and-Libraries)
 
 [UI/UX](https://github.com/Udaykir02/GDP_Group-3/wiki/UI/UX)
+
+[Product Management](https://github.com/Udaykir02/GDP_Group-3/wiki/ProdManagement)
