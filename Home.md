@@ -3,8 +3,8 @@
 
 ## E-commerce Shopping System
 
-[Frameworks&Libraries](https://github.com/Udaykir02/GDP_Group-3/wiki/Frameworks-and-Libraries)
+- [Frameworks&Libraries](https://github.com/Udaykir02/GDP_Group-3/wiki/Frameworks-and-Libraries)
 
-[UI/UX](https://github.com/Udaykir02/GDP_Group-3/wiki/UI/UX)
+- [UI/UX](https://github.com/Udaykir02/GDP_Group-3/wiki/UI/UX)
 
-[Product Management](https://github.com/Udaykir02/GDP_Group-3/wiki/ProdManagement)
+- [Product Management](https://github.com/Udaykir02/GDP_Group-3/wiki/ProdManagement)
