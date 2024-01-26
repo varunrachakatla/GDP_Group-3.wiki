@@ -28,3 +28,12 @@
   - Holds certifications in Microsoft Azure, demonstrating commitment to cloud expertise.
   - Versatility in legacy systems (Mainframes) and modern data technologies positions for a hybrid skill set.
 
+## 4. Srikanth Boppudi
+- GitHub Username: srikanthboppudi
+- [GitHub Repository](https://github.com/Udaykir02/GDP_Group-3)
+- Strengths and Interests:
+  - I have one year of experience as data analyst at HCL Technologies.
+  - I am Proficient in Java, SQL, IBM Infoshpere DataStage(ETL Tool), MongoDB, Control-M, Unix.
+  - I have done the certifications on SQL Intermediate and Advanced Stages.
+  - Hands on Experience on SQL.
+
