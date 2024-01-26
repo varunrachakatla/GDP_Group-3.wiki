@@ -11,13 +11,19 @@
 
    b. Can we start development of the application?
       - Asked by Uday Singamala
-
+ 
+   c. can we use MongoDB as the Backend of the application?
+      - Asked by Srikanth Boppudi 
 4. **Specific Answers Given (and who gave them):**
    a. Can we use a third-party search bar?
       - Answer: It is recommended to use our own algorithm for the search bar.
       - Answer provided by: Mark Chai
 
    b. Can we start development of the application?
+      - Answer: Yes
+      - Answer provided by: Mark Chai
+
+   c. can we use MongoDB as the Backend of the application?
       - Answer: Yes
       - Answer provided by: Mark Chai
 
