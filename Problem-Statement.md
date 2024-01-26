@@ -9,6 +9,8 @@ The rapid growth of online retail has reshaped consumer behavior, with a signifi
 1. **User Engagement:**
    - Users face difficulties in finding relevant products quickly.
    - Low engagement due to a lack of personalized recommendations and targeted promotions.
+   - Interactive features such as gamification to make the shopping experience more enjoyable.
+   - Social integration for sharing purchases and recommendations with friends.
 
 2. **Checkout Process:**
    - Cumbersome and time-consuming checkout process leading to cart abandonment.
