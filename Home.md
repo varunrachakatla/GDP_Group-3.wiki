@@ -21,6 +21,6 @@
 
 ## [Project Charter](link_to_project_charter)
 
-## [Problem Statement](link_to_problem_statement)
+## [Problem Statement](https://github.com/Udaykir02/GDP_Group-3/wiki/Problem-Statement)
 
 ## [About the Developer Team](https://github.com/Udaykir02/GDP_Group-3/wiki/About-the-Developers)
