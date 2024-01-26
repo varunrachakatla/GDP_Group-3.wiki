@@ -16,3 +16,15 @@
   - Adaptability, Strong work ethics, Effective Team member.
   - Proficient in Python.
   - I did not have any prior experience in the Software field but, with my curiosity I had done AWS (Amazon Web Services) and Python programming courses.
+
+## 3. Sai Krishna Koduri
+- GitHub Username: SaiKrishnaKoduri
+- [GitHub Repository](https://github.com/Udaykir02/GDP_Group-3)
+- Strengths and Interests:
+  - 2 years of professional experience in Tata Consultancy Services.
+  - Proficient in Java, SQL, Teradata, DB2, Informatica, and Mainframes.
+  - Strong foundation in programming, database management, and data integration.
+  - Aspiring Cloud Engineer with a keen interest in cloud technologies.
+  - Holds certifications in Microsoft Azure, demonstrating commitment to cloud expertise.
+  - Versatility in legacy systems (Mainframes) and modern data technologies positions for a hybrid skill set.
+
