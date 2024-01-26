@@ -15,7 +15,7 @@
 
 - [Order Processing Workflow](https://github.com/Udaykir02/GDP_Group-3/wiki/OrderProcessing)
 
-## [Minutes of Meeting (MOM)](link_to_mom_page)
+## [Minutes of Meeting (MOM)](https://github.com/Udaykir02/GDP_Group-3/wiki/MOM)
 
 ## [Weekly Status Updates](link_to_weekly_status_updates)
 
