@@ -1,4 +1,4 @@
-# Problem Statement: Enhancing E-commerce Mobile Experience
+# Enhancing E-commerce Mobile Experience
 
 ## Background
 
