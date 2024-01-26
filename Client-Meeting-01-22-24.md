@@ -1,9 +1,28 @@
-# Researching the Project
 
+1. **Who was present**
+   - All team members were present at the meeting, including Varunraj Rachakatla, Sai Krishna Koduri, Mahesh Gudla, Uday Singamala, Srikanth Boppudi, and Nikith kumar Bandaru.
 
-- The client has suggested starting the implementation of the actual project. <br/>
+2. **Meeting Agenda:**
+   - The primary agenda for the meeting was to discuss the requirements for the ecommerce app.
 
-- They have recommended developing the application and incorporating a shopping cart feature. <br/>
-- Additionally, the client has advised using our own algorithm to search for third-party services.  <br/>
-- Internal meetings are also suggested to be held frequently. <br/>
+3. **Specific Questions Asked (and who asked them):**
+   a. Can we use a third-party search bar?
+      - Asked by Varunraj Rachakatla
 
+   b. Can we start development of the application?
+      - Asked by Uday Singamala
+
+4. **Specific Answers Given (and who gave them):**
+   a. Can we use a third-party search bar?
+      - Answer: It is recommended to use our own algorithm for the search bar.
+      - Answer provided by: Mark Chai
+
+   b. Can we start development of the application?
+      - Answer: Yes
+      - Answer provided by: Mark Chai
+
+5. **Action Items:**
+   - The decision was made to showcase UI wireframes for the home page in the next meeting with the client.
+
+6. **The next meeting is scheduled for February 2, 2024.**
+```
