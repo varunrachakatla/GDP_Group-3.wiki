@@ -14,3 +14,13 @@
 - [Backend](https://github.com/Udaykir02/GDP_Group-3/wiki/Backend)
 
 - [Order Processing Workflow](https://github.com/Udaykir02/GDP_Group-3/wiki/OrderProcessing)
+
+## [Minutes of Meeting (MOM)](link_to_mom_page)
+
+## [Weekly Status Updates](link_to_weekly_status_updates)
+
+## [Project Charter](link_to_project_charter)
+
+## [Problem Statement](link_to_problem_statement)
+
+## [About the Developer Team](https://github.com/Udaykir02/GDP_Group-3/wiki/About-the-Developers)
