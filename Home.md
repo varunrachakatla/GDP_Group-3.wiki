@@ -19,7 +19,7 @@
 
 ## [Weekly Status Updates](link_to_weekly_status_updates)
 
-## [Project Charter](link_to_project_charter)
+## [Project Charter](https://github.com/Udaykir02/GDP_Group-3/wiki/Project-Charter)
 
 ## [Problem Statement](https://github.com/Udaykir02/GDP_Group-3/wiki/Problem-Statement)
 
