@@ -37,3 +37,11 @@
   - I have done the certifications on SQL Intermediate and Advanced Stages.
   - Hands on Experience on SQL.
 
+## 5. Nikith Kumar Bandaru
+- GitHub Username: nikikumarbandaru
+- [GitHub Repository](https://github.com/Udaykir02/GDP_Group-3)
+- Strengths and Interests:
+  - I have one and a half year of experience as a Data Scientist, during my project tenure at Tata Consultancy Services. which helped me develop my team playing skills and communication skills which I believe are my strengths. 
+  - I am interested and proficient in Java, SQL, Python and in visualization software Tableau, PowerBI and Microsoft Excel and also in few frameworks and tools and cloud technologies.
+  - I have done the certifications on the Data Analytics, Software Defined Networking and programming domains.
+
