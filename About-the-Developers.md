@@ -45,3 +45,10 @@
   - I am interested and proficient in Java, SQL, Python and in visualization software Tableau, PowerBI and Microsoft Excel and also in few frameworks and tools and cloud technologies.
   - I have done the certifications on the Data Analytics, Software Defined Networking and programming domains.
 
+## 6. Mahesh Gudla
+- GitHub Username: mahesh0115
+- [GitHub Repository](https://github.com/Udaykir02/GDP_Group-3)
+- Strengths and Interests:
+  - Analytical Problem Solver, Exceptional Time Management, Clear and Effective Communicator, Detail-Oriented Perfectionist.
+  - Skilled in Java, Tableau, Web Technologies, and Databases..
+  - Aspiring DevOps Engineer, eager to transition into the IT sector despite lacking prior experience, fueled by a strong commitment to skill development and learning.
