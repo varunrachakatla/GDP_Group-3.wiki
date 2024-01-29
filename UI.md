@@ -37,11 +37,6 @@ Establish a hierarchy with different font sizes and styles for headings, subhead
 Select a color scheme that aligns with your brand identity and evokes the desired emotions.  
 Consider color contrast for accessibility and readability.
 
-## Iconography:
-
-Use consistent and meaningful icons to enhance visual communication.  
-Ensure that icons are easily recognizable and have a clear purpose.
-
 ## Feedback and Microinteractions:
 
 Implement feedback mechanisms to inform users of their actions.  
