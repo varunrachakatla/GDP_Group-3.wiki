@@ -25,5 +25,5 @@
 
 ## [About the Developer Team](https://github.com/Udaykir02/GDP_Group-3/wiki/About-the-Developers)
 
-## [Functional Requirements List](https://github.com/Udaykir02/GDP_Group-3/Functional-Requirements-List)
+
 
