@@ -1,4 +1,4 @@
-## **Project: E-commerce shopping system - Android/IOS
+## **Project: E-commerce shopping system - Android/IOS**
 
 ### **Use Case 1: Authentication and Registration of Users**
 
