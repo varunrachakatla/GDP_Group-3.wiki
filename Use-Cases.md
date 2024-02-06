@@ -9,7 +9,7 @@
 2. The system utilizes secure authentication methods to safeguard user login credentials.
 3. Optionally, users can expedite the onboarding process by using social network login choices.
 
-**Result:** Users successfully registering and authenticating are granted access to customized features.
+**Results:** Users successfully registering and authenticating are granted access to customized features.
 
 ### Use Case 2: Product Browsing
 
