@@ -27,7 +27,7 @@
 
 ## [Functional Requirements List](https://github.com/Udaykir02/GDP_Group-3//wiki/Functional-Requirements-List)
 
-## [Use Cases Iteration1](https://github.com/Udaykir02/GDP_Group-3//wiki/Usecases-Iteration1)
+## [Use Cases Iteration1](https://github.com/Udaykir02/GDP_Group-3//wiki/Use-Cases-Iteration1)
 
 ## [List Of Proposed Prototypes](https://github.com/Udaykir02/GDP_Group-3//wiki/List-Of-Proposed-Prototypes)
 
