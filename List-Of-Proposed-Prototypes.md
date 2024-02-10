@@ -62,3 +62,13 @@ Enables visitors to explore thorough vendor profiles, rate vendors, and browse, 
 3. Review and examine various suppliers available.
 4. Navigate seamlessly through the platform's pathways.
 5. Get close proximity vendor shops over a map ui.
+
+### Seventh Prototype: Search Engine
+Provide customers/users to search products efficiently and seamlessly.
+
+### Features:
+
+1. The Search is robust and efficient.
+2. The Search will display a user input specific products.
+3. The Search is also used to get the vendors based on their titles and locations in vendor list ui.
+4. The Search will have security measures against cyber attacks such as data breaches, leaks, or hacks.
