@@ -61,3 +61,4 @@ Enables visitors to explore thorough vendor profiles, rate vendors, and browse, 
 2. Explore comprehensive vendor profiles thoroughly.
 3. Review and examine various suppliers available.
 4. Navigate seamlessly through the platform's pathways.
+5. Get close proximity vendor shops over a map ui.
