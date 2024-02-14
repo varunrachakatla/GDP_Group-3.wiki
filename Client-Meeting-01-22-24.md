@@ -29,6 +29,4 @@
 
 5. **Action Items:**
    - The decision was made to showcase UI wireframes for the home page in the next meeting with the client.
-
-6. **The next meeting is scheduled for February 2, 2024.**
 ```
