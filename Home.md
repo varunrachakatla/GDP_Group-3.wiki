@@ -32,3 +32,5 @@
 ## [List Of Proposed Prototypes](https://github.com/Udaykir02/GDP_Group-3//wiki/List-Of-Proposed-Prototypes)
 
 ## [Non Functional Requirements List](https://github.com/Udaykir02/GDP_Group-3//wiki/Non-Functional-Requirements-List)
+
+## [Data Management Plan](https://github.com/Udaykir02/GDP_Group-3/wiki/Data-Management-Plan)
