@@ -16,7 +16,7 @@
 4. **Specific Answers Given (and who gave them):**
    
    a. Can we use a third-party payment gateway?
-      - Answer: Yes, you can use the third party payment gateway.
+      - Answer: Yes, you can use the third-party payment gateway.
       - Answer provided by: Mark Chai
 
    b. Do you have administrator access for the application?
@@ -25,4 +25,7 @@
 
 5. **Action Items:**
    - The decision was made to start working on the development of the prototype application and build a basic admin dashboard.
+
+6. **When is the next meeting (no more than two weeks away):**
+   - TBD.
 ```
