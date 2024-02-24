@@ -14,6 +14,7 @@
       - Asked by Mark Chai (client)
  
 4. **Specific Answers Given (and who gave them):**
+   
    a. Can we use a third-party payment gateway?
       - Answer: Yes, you can use the third party payment gateway.
       - Answer provided by: Mark Chai
