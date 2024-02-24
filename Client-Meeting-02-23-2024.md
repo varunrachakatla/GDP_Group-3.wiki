@@ -6,6 +6,7 @@
    - The primary agenda for the meeting was to discuss the requirements for the ecommerce app.
 
 3. **Specific Questions Asked (and who asked them):**
+
    a. Can we use a third-party payment gateway?
       - Asked by Varunraj Rachakatla
 
