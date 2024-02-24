@@ -29,4 +29,7 @@
 
 5. **Action Items:**
    - The decision was made to showcase UI wireframes for the home page in the next meeting with the client.
+
+6. **When is the next meeting (no more than two weeks away):**
+   - TBD.
 ```
