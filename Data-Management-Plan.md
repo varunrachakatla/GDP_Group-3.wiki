@@ -24,6 +24,7 @@
  
 | Field       | Type            | Description                               |
 |-------------|-----------------|-------------------------------------------|
+| skuId        | String          | Inventory unique Id                      |
 | item        | String          | Name of the item                          |
 | price       | Number          | Price of the item                         |
 | qty         | Number          | Quantity of the item available            |
@@ -54,6 +55,7 @@
  
 | Field            | Type           | Description                                     |
 |------------------|----------------|-------------------------------------------------|
+| orderId           | String         | Order unique Id                        |
 | userId           | String         | Customer's email address                        |
 | paymentId        | String         | Payment ID                                      |
 | vendorId         | String         | Vendor ID                                       |
@@ -158,6 +160,7 @@ By adhering to these security and functional standards, the e-commerce software 
 ### Order Schema
 ```
 {
+  "orderId": "String",
   "userId": "String",
   "paymentId": "String",
   "vendorId": "String",
