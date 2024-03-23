@@ -32,7 +32,7 @@
 28. The system **SHOULD** enable users to link their accounts with external authentication providers (e.g., Google, Facebook).
 29. The system **SHOULD** send email notifications for critical account activities (e.g., password changes, account deactivation).
 
-Additional Features:
+## Additional Features:
 
 30. The system **MAY** implement a biometric authentication feature for supported devices.
 31. The system **MAY** provide users with the option to choose between light and dark themes in the user interface.
@@ -42,7 +42,7 @@ Additional Features:
 35. The system **MAY** include saved vendor preferences.
 36. The system **MAY** take the user's address and contact number for order fulfillment.
 
-Negative Requirements:
+## Negative Requirements:
 
 37. The system **SHALL NOT** include any ads.
 38. Sensitive data, including credit card numbers, **SHALL NOT** be stored by the system in plain text.
