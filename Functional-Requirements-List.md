@@ -24,37 +24,27 @@
 20. The system **SHALL** provide a search engine for the products which is robust and efficient.
 21. The system **SHALL** provide wide varieties of products.
 22. The system **SHALL** allow filtering of products based on the product categories, price, brand, etc.
-23. The system **SHALL** display a profile UI screen allowing users to view and edit their personal information.
-24. The system **SHALL** offer an order tracking UI, enabling users to monitor the status of their orders in real time.
-25. The system **SHALL** implement a secure and user-friendly checkout process, ensuring smooth transaction completion.
-26. The system **SHALL** provide a shipping tracking UI, facilitating vendors in tracking the delivery status of the orders.
-27. The system branding **SHOULD** be less compared to vendor branding.
-28. The system **SHOULD** provide a specific vendor branding.
-29. The system **SHOULD** implement multi-factor authentication for enhanced security.
-30. The system **SHOULD** provide real-time feedback on the strength of user-created passwords.
-31. User account options, including notification choices, **SHOULD** be customizable via the system.
-32. The system **SHOULD** enable users to link their accounts with external authentication providers (e.g., Google, Facebook).
-33. The system **SHOULD** send email notifications for critical account activities (e.g., password changes, account deactivation).
-34. The system **SHOULD** offer a comprehensive admin dashboard for effective monitoring and management.
-35. The system **SHOULD** incorporate a robust vendor management system to streamline vendor interactions and transactions.
-36. The system **SHOULD** deploy an efficient order management system to ensure accurate and timely order processing.
+23. The system branding **SHOULD** be less compared to vendor branding.
+24. The system **SHOULD** provide a specific vendor branding.
+25. The system **SHOULD** implement multi-factor authentication for enhanced security.
+26. The system **SHOULD** provide real-time feedback on the strength of user-created passwords.
+27. User account options, including notification choices, **SHOULD** be customizable via the system.
+28. The system **SHOULD** enable users to link their accounts with external authentication providers (e.g., Google, Facebook).
+29. The system **SHOULD** send email notifications for critical account activities (e.g., password changes, account deactivation).
 
-## Additional Features:
+Additional Features:
 
-37. The system **MAY** implement a biometric authentication feature for supported devices.
-38. The system **MAY** provide users with the option to choose between light and dark themes in the user interface.
-39. The system **MAY** offer a "Remember Me" functionality for convenient user login on trusted devices.
-40. The system **MAY** allow users to export their account data in a downloadable format.
-41. The system **MAY** integrate with third-party identity verification services for enhanced user verification.
-42. The system **MAY** include saved vendor preferences.
-43. The system **MAY** take the user's address and contact number for order fulfillment.
-44. The system **MAY** incorporate automated recommendation algorithms based on user preferences and purchase history.
-45. The system **MAY** include a live chat or messaging feature for customer support.
-46. The system **MAY** utilize affiliate tracking and management tools for partners.
+30. The system **MAY** implement a biometric authentication feature for supported devices.
+31. The system **MAY** provide users with the option to choose between light and dark themes in the user interface.
+32. The system **MAY** offer a "Remember Me" functionality for convenient user login on trusted devices.
+33. The system **MAY** allow users to export their account data in a downloadable format.
+34. The system **MAY** integrate with third-party identity verification services for enhanced user verification.
+35. The system **MAY** include saved vendor preferences.
+36. The system **MAY** take the user's address and contact number for order fulfillment.
 
-## Negative Requirements:
+Negative Requirements:
 
-47. The system **SHALL NOT** include any ads.
-48. Sensitive data, including credit card numbers, **SHALL NOT** be stored by the system in plain text.
-49. Without express user authorization, the system **SHALL NOT** share user data with third parties.
-50. The system **SHALL NOT** allow more than three consecutive failed login attempts within a five-minute window.
+37. The system **SHALL NOT** include any ads.
+38. Sensitive data, including credit card numbers, **SHALL NOT** be stored by the system in plain text.
+39. Without express user authorization, the system **SHALL NOT** share user data with third parties.
+40. The system **SHALL NOT** allow more than three consecutive failed login attempts within a five-minute window.
