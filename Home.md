@@ -23,6 +23,8 @@
 
 ## [Problem Statement](https://github.com/Udaykir02/GDP_Group-3/wiki/Problem-Statement)
 
+## [Problem Statement (Draft 2)](https://github.com/Udaykir02/GDP_Group-3/wiki/Problem-Statement-(Draft-2))
+
 ## [About the Developer Team](https://github.com/Udaykir02/GDP_Group-3/wiki/About-the-Developers)
 
 ## [Functional Requirements List](https://github.com/Udaykir02/GDP_Group-3//wiki/Functional-Requirements-List)
