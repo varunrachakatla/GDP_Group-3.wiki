@@ -33,6 +33,8 @@
 
 ## [Use Cases Iteration1](https://github.com/Udaykir02/GDP_Group-3//wiki/Use-Cases-Iteration1)
 
+## [Use Cases Iteration2](https://github.com/Udaykir02/GDP_Group-3/wiki/Use-Cases-(Iteration-2))
+
 ## [List Of Proposed Prototypes](https://github.com/Udaykir02/GDP_Group-3//wiki/List-Of-Proposed-Prototypes)
 
 ## [List Of Proposed Prototypes (Iteration 2)](https://github.com/Udaykir02/GDP_Group-3//wiki/List-Of-Proposed-Prototypes-(Iteration-2))
