@@ -2,6 +2,6 @@
 
 **Project Design** - [https://github.com/Udaykir02/GDP_Group-3/wiki/Project-Design](https://github.com/Udaykir02/GDP_Group-3/wiki/Project-Design)
 
-**Meeting Minutes** -
+**Meeting Minutes** - [https://github.com/Udaykir02/GDP_Group-3/wiki/Client-Meeting](https://github.com/Udaykir02/GDP_Group-3/wiki/Client-Meeting)
 
 **Development** -
