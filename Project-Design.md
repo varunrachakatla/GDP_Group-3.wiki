@@ -25,3 +25,6 @@
   List of Proposed Prototypes Iteration 1 - [https://github.com/Udaykir02/GDP_Group-3//wiki/List-Of-Proposed-Prototypes](https://github.com/Udaykir02/GDP_Group-3//wiki/List-Of-Proposed-Prototypes)
 
   List of Proposed Prototypes Iteration 2 - [https://github.com/Udaykir02/GDP_Group-3//wiki/List-Of-Proposed-Prototypes-(Iteration-2)](https://github.com/Udaykir02/GDP_Group-3//wiki/List-Of-Proposed-Prototypes-(Iteration-2))
+
+**Iteration Plan**
+Iteration Plan: Day 1 Week 1 - [https://github.com/varunrachakatla/GDP_Group-3/wiki/Iteration-Plan:-Day-1-Week-1](https://github.com/varunrachakatla/GDP_Group-3/wiki/Iteration-Plan:-Day-1-Week-1)
