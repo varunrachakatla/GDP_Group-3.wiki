@@ -29,3 +29,5 @@
 **Iteration Plan**
 
 Iteration Plan: Day 1 Week 1 - [https://github.com/varunrachakatla/GDP_Group-3/wiki/Iteration-Plan:-Day-1-Week-1](https://github.com/varunrachakatla/GDP_Group-3/wiki/Iteration-Plan:-Day-1-Week-1)
+
+Iteration Plan: Day 3 Week 1 - [https://github.com/varunrachakatla/GDP_Group-3/wiki/Iteration-Plan:-Day-1-Week-1](https://github.com/varunrachakatla/GDP_Group-3/wiki/Iteration-Plan:-Day-3-Week-1)
