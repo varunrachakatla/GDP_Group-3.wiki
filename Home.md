@@ -5,3 +5,5 @@
 **Meeting Minutes** - [https://github.com/Udaykir02/GDP_Group-3/wiki/Client-Meeting](https://github.com/Udaykir02/GDP_Group-3/wiki/Client-Meeting)
 
 **Development** - [https://github.com/Udaykir02/GDP_Group-3/wiki/Development](https://github.com/Udaykir02/GDP_Group-3/wiki/Development)
+
+**Test Plan** - [https://github.com/varunrachakatla/GDP_Group-3/wiki/Test-Plan/_edit](https://github.com/varunrachakatla/GDP_Group-3/wiki/Test-Plan/_edit)
