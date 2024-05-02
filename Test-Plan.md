@@ -41,7 +41,7 @@ Restricted resources could influence the depth and breadth of testing, leading t
 
 #### To be tested
 
-| Feature description | Functional Requirement | 
+| Feature description | List of Functional Requirements | 
 | ------------------- | ---------------------- |
 | Login | 
 | | The system **SHALL** authenticate user credentials. (FR 1) |
@@ -64,3 +64,59 @@ Restricted resources could influence the depth and breadth of testing, leading t
 | Maps API | FR 12 | Testing for the Google Maps API isn't typically necessary due to its robustness and widespread usage, backed by rigorous internal testing by Google. |
 | Stripe Payments API | FR 16 | Testing for the Stripe Payments API is typically not required because Stripe provides a robust suite of pre-configured testing tools and environments, such as their sandbox mode, which allows developers to simulate transactions without affecting live data
 | Algolia Search API | FR 20 | Testing for the Algolia Search API may not be necessary because Algolia provides its own robust testing infrastructure, ensuring reliability and accuracy of search results. Additionally, given Algolia's extensive documentation and straightforward integration process, developers can confidently rely on the API without the need for extensive manual testing |
+
+### Approach
+
+#### Tools
+
+Unit Testing (Jest)
+
+Black box Testing(Generating Testcases)
+
+#### Methods  
+
+User Interface (UI) Testing
+
+Integration Testing
+
+User Acceptance Testing (UAT)
+
+# Test Deliverables:
+
+1. **Login Functionality:**
+   - **How it will be tested:**
+     - Unit tests for authentication of user credentials.
+     - Unit tests to verify encryption and secure storage of user passwords.
+     - Unit tests for password reset procedure.
+   - **Test Cases:**
+     - General cases: Valid user login credentials, successful password reset.
+     - Error cases: Incorrect password for login, invalid email format for password reset.
+     - Edge cases: Testing password recovery under heavy load.
+   - **Pass/Fail Criteria:**
+     - Unit tests: Undergoing testing, results pending.
+
+2. **HomePage:**
+   - **How it will be tested:**
+     - System tests for navigation flow.
+     - System tests to ensure the availability of a wide variety of products.
+     - System tests for adding products to the cart.
+   - **Test Cases:**
+     - General cases: Smooth navigation, diverse product selection, successful addition to cart.
+     - Error cases: Navigation errors, missing product categories, cart functionality failure.
+     - Edge cases: Testing navigation across different screen sizes and resolutions.
+   - **Pass/Fail Criteria:**
+     - System tests: Currently being executed, awaiting results.
+
+3. **Vendor List:**
+   - **How it will be tested:**
+     - System tests to verify the presence of a list of local shop vendors.
+     - System tests for the user interface of vendor products and services.
+     - System tests for the Map Routing Mechanism.
+   - **Test Cases:**
+     - General cases: Vendor list display, user-friendly interface for vendor products, successful map routing.
+     - Error cases: Missing vendors, UI glitches, routing errors.
+     - Edge cases: Testing map routing with various starting and ending points.
+   - **Pass/Fail Criteria:**
+     - System tests: In progress, completion pending.
+
+
