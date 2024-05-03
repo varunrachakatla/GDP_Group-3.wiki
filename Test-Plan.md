@@ -81,42 +81,29 @@ Integration Testing
 
 User Acceptance Testing (UAT)
 
-# Test Deliverables:
+### Test Deliverables:
 
-1. **Login Functionality:**
-   - **How it will be tested:**
-     - Unit tests for authentication of user credentials.
-     - Unit tests to verify encryption and secure storage of user passwords.
-     - Unit tests for password reset procedure.
-   - **Test Cases:**
-     - General cases: Valid user login credentials, successful password reset.
-     - Error cases: Incorrect password for login, invalid email format for password reset.
-     - Edge cases: Testing password recovery under heavy load.
-   - **Pass/Fail Criteria:**
-     - Unit tests: Undergoing testing, results pending.
+#### Login
 
-2. **HomePage:**
-   - **How it will be tested:**
-     - System tests for navigation flow.
-     - System tests to ensure the availability of a wide variety of products.
-     - System tests for adding products to the cart.
-   - **Test Cases:**
-     - General cases: Smooth navigation, diverse product selection, successful addition to cart.
-     - Error cases: Navigation errors, missing product categories, cart functionality failure.
-     - Edge cases: Testing navigation across different screen sizes and resolutions.
-   - **Pass/Fail Criteria:**
-     - System tests: Currently being executed, awaiting results.
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+| ----------- | --------------------- | --------- | ------------------ | --------- |
+| FR 1        | System authenticates user credentials | Unit (Jest) | Varun Raj | In Progress |
+| FR 2        | System securely stores user passwords | Unit (Jest) | Uday | In Progress |
+| FR 4        | System facilitates password reset securely | Unit (Jest) | Nikith | In Progress |
 
-3. **Vendor List:**
-   - **How it will be tested:**
-     - System tests to verify the presence of a list of local shop vendors.
-     - System tests for the user interface of vendor products and services.
-     - System tests for the Map Routing Mechanism.
-   - **Test Cases:**
-     - General cases: Vendor list display, user-friendly interface for vendor products, successful map routing.
-     - Error cases: Missing vendors, UI glitches, routing errors.
-     - Edge cases: Testing map routing with various starting and ending points.
-   - **Pass/Fail Criteria:**
-     - System tests: In progress, completion pending.
+#### HomePage
 
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+| ----------- | --------------------- | --------- | ------------------ | --------- |
+| FR 8        | System provides smooth navigation flow | Unit (Jest) | Srikanth | In Progress |
+| FR 20       | System offers wide variety of products | Unit (Jest) | Sai Krishna | In Progress |
+| FR 17       | System allows addition of products to cart | Unit (Jest) | Mahesh | In Progress |
+
+#### Vendor List
+
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+| ----------- | --------------------- | --------- | ------------------ | --------- |
+| FR 6        | System provides list of local shop vendors | Unit (Jest) | Varun Raj | In Progress |
+| FR 7        | System offers user interface for vendor products | Unit (Jest) | Uday | In Progress |
+| FR 11       | System includes Map Routing Mechanism | Unit (Jest) | Nikith | In Progress |
 
