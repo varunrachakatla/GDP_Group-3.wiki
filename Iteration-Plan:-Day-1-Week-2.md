@@ -7,10 +7,12 @@ Tasks from the previous iteration plan:
 |-----------------------------------------------------|--------|
 | Adding add to cart routes and admin routes and controllers (Nikith) | Done   |
 | Adding order routes and controllers (Uday)         | Done   |
+| Stripe client side integration (Uday) | Done   |
 | Adding product routes and controllers (Sai Krishna) | Done   |
 | Adding profile routes and controllers (Mahesh)     | Done   |
 | Adding vendor routes and controllers (Srikanth)    | Done   |
 | Adding purchase product routes and shipping routes (Varun Raj) | Done   |
+
 
 ### Tasks not Completed:
 1. **None**
