@@ -1,8 +1,12 @@
-**Tools/services used:**
+**Tools Used:**
 
 * Back-end: NodeJS
 * Front-end: React Native (iOS/Android)
 * Database: MongoDB
+
+**Services Used**
+* Algolia : Search-as-a-service platform
+* Google Maps API: Integrate Google's Place details 
 
 ## Setting Up MongoDB Connection URL from MongoDB Atlas
 
@@ -54,7 +58,7 @@ That's it! You've successfully set up a MongoDB connection URL from MongoDB Atla
 * _**Install Server Dependencies:**_ Run the command **npm install** in the terminal and press Enter. 
 
 
-## Directions to run the code for testing:**
+## Directions to run the code for testing:
 
 **Go to the project repo:** [Project Repo](https://github.com/varunrachakatla/GDP_Group-3.git)
 
