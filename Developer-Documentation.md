@@ -7,6 +7,7 @@
 **Services Used**
 * Algolia : Search-as-a-service platform
 * Google Maps API: Integrate Google's Place details 
+* Stripe: Payment Integration
 
 ## Setting Up MongoDB Connection URL from MongoDB Atlas
 
