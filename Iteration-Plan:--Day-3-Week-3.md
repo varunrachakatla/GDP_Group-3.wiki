@@ -5,11 +5,11 @@ Tasks from the previous iteration plan:
 
 | Task                                                | Status |
 |-----------------------------------------------------|--------|
-| subscription-based pricing for the vendors | Not Executed   |
-| profile UI Screen for users         | Not Executed   |
+| subscription-based pricing for the vendors | In progress   |
+| profile UI Screen for users         | In progress   |
 | provide payment gateway for order placement and billing | Done   |
 | Adding required products to the cart | Done   |
-| filtering the products             | Not Executed   |
+| filtering the products             | In progress   |
 | purchasing products  | Done |
 
 ### Tasks not Completed:
