@@ -5,6 +5,7 @@
    - The primary agenda for the meeting was to discuss about progress of the functionalities for the ecommerce app.
 
 3. **Specific Questions Asked (and who asked them):**
+
    a. To which extent should the delivery management system be developed ?
       - Asked by Varunraj Rachakatla
     
@@ -12,6 +13,7 @@
       - Asked by Mark Chai
 
 4. **Specific Answers Given (and who gave them):**
+
    a. To which extent should the delivery management system be developed ?
       - Answer: The delivery management should display the date of delivery.
       - Answer provided by: Mark Chai
