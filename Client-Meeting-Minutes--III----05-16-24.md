@@ -9,7 +9,7 @@
    a. To which extent should the delivery management system be developed ?
       - Asked by Varunraj Rachakatla
     
-   b. How many functionalities are pending as of now ?
+   b. How many functionalities are pending?
       - Asked by Mark Chai
 
 4. **Specific Answers Given (and who gave them):**
