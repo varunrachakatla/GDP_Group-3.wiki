@@ -178,7 +178,7 @@ Once you are done with the testing and ready to publish to App Store, follow alo
 
 Launch your terminal, and navigate into the iOS folder of your app and type open ..
 
-Double click on YOUR_APP_NAME.xcworkspace.
+Double click on Storegrab.xcworkspace.
 
 It should launch XCode.
 
