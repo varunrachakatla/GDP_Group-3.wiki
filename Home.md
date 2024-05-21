@@ -9,3 +9,5 @@
 **Test Plan** - [https://github.com/varunrachakatla/GDP_Group-3/wiki/Test-Plan](https://github.com/varunrachakatla/GDP_Group-3/wiki/Test-Plan)
 
 **Deployment Document** - (https://github.com/varunrachakatla/GDP_Group-3/wiki/Deployment-Documentation)
+
+**User Documentation** - (https://github.com/varunrachakatla/GDP_Group-3/wiki/User-Documentation)
