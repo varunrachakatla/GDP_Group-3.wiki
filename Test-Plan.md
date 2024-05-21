@@ -357,9 +357,7 @@ User Acceptance Testing (UAT)
 - **Error Cases:**
   - Delivery details not updating correctly.
 
-**FR 24: The system SHALL provide an order tracking UI, enabling users to monitor the status of their orders in
-
- real time.**
+**FR 24: The system SHALL provide an order tracking UI, enabling users to monitor the status of their orders in real time.**
 - **General Working Cases:**
   - Users can track order status.
 - **Edge/Special Working Cases:**
