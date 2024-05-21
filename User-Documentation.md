@@ -1,3 +1,7 @@
+Directions to set up a development environment:
+
+Go to the Developer Documentation: [Developer Documentation](https://github.com/varunrachakatla/GDP_Group-3/wiki/Developer-Documentation)
+
 # User Registration and Login
 
 <img src="https://github.com/varunrachakatla/GDP_Group-3/assets/54131260/bab62316-3e94-4259-9b63-d796f45739e8" alt="WhatsApp Image" width="200" height="300">
