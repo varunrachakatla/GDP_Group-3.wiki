@@ -23,7 +23,7 @@
 19. The system **SHALL** allow users to purchase products.
 20. The system **SHALL** provide a search engine for the products which is robust and efficient.
 21. The system **SHALL** provide wide varieties of products.
-22. The system **SHALL** allow filtering of products based on the product categories, price, brand, etc.
+22. The system **SHALL** allow filtering of products based on the product categories, brand, etc.
 23. The system **SHALL** display a profile UI screen allowing users to view and edit their personal information.
 24. The system **SHALL** offer an order tracking UI, enabling users to monitor the status of their orders in real time.
 25. The system **SHALL** implement a secure and user-friendly checkout process, ensuring smooth transaction completion.
